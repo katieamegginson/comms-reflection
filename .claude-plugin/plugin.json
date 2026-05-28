@@ -1,0 +1,15 @@
+{
+  "name": "comms-reflection",
+  "version": "0.3.0",
+  "description": "Reflection on how your meetings and chat conversations are going — a scheduled daily review plus an on-demand /analyze-meeting command. Surfaces real patterns in your communication, not vague positivity.",
+  "author": {
+    "name": "Katie Megginson"
+  },
+  "keywords": [
+    "reflection",
+    "coaching",
+    "communication",
+    "meetings",
+    "self-awareness"
+  ]
+}

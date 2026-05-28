@@ -1,0 +1,37 @@
+{
+  "name": "katieamegginson-plugins",
+  "description": "Plugins by Katie Megginson — useful tools for communication, reflection, and other knowledge work.",
+  "owner": {
+    "name": "Katie Megginson",
+    "email": "katie@bigcartel.com"
+  },
+  "plugins": [
+    {
+      "name": "comms-reflection",
+      "source": "./",
+      "description": "Reflection on how your meetings and chat conversations are going — a scheduled daily review plus an on-demand /analyze-meeting command. Surfaces real patterns in your communication, not vague positivity.",
+      "version": "0.3.0",
+      "author": {
+        "name": "Katie Megginson"
+      },
+      "homepage": "https://github.com/katieamegginson/comms-reflection",
+      "repository": "https://github.com/katieamegginson/comms-reflection",
+      "license": "MIT",
+      "keywords": [
+        "reflection",
+        "coaching",
+        "communication",
+        "meetings",
+        "self-awareness"
+      ],
+      "category": "productivity",
+      "tags": [
+        "reflection",
+        "coaching",
+        "communication",
+        "meetings",
+        "chat"
+      ]
+    }
+  ]
+}
